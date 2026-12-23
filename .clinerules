@@ -1,0 +1,28 @@
+# Project Rules: project_dua (Corporate Website - Perizinan TKA & Paspor)
+
+## Tech Stack & Environment
+- OS & Local Server: macOS + MAMP.
+- PHP Version: PHP 8.3 (gunakan sintaks PHP 8.3 yang modern dan aman jika suatu saat ada kebutuhan server-side seperti form handler / templating).
+- Frontend: HTML5, Tailwind CSS (via CDN), Vanilla JavaScript.
+- Jangan menambahkan build step berat (Webpack/Vite/Node) kecuali diminta secara eksplisit—pastikan halaman bisa langsung dibuka via browser atau MAMP.
+
+## Brand Identity & Design Guidelines
+- Warna Utama (Brand/Logo): `#3498DB`.
+- Palet Pendukung: Putih, abu-abu netral terang (`#F8FAFC` / `#F1F5F9`), dan aksen biru gelap (`#1B4F72` / `#2C3E50`) untuk kontras teks dan footer.
+- Nuansa: Korporat modern, bersih, profesional, dan terpercaya.
+- Layout wajib responsif penuh (*mobile-first* & nyaman di layar desktop).
+
+## Core Content & Localization (ID / EN)
+- Layanan utama yang wajib tercantum:
+  1. Konsultan Perizinan Tenaga Kerja Asing (RPTKA, Notifikasi/IMTA, KITAS Kerja, KITAP, Visa Bisnis).
+  2. Pembuatan & Pengurusan Paspor (Paspor Baru, Perpanjangan, Perubahan Data, E-Paspor, Layanan Percepatan).
+  3. Layanan Pendukung (Pendirian PT Lokal/PT PMA, NIB/OSS, Legalisasi Dokumen, KITAS Keluarga).
+- **Wajib Bilingual (Indonesia & Inggris):**
+  - Setiap teks baru yang ditambahkan ke HTML **harus** menggunakan atribut `data-i18n` (atau kamus objek di JavaScript) dengan terjemahan lengkap untuk Bahasa Indonesia (`id`) dan Bahasa Inggris (`en`).
+  - Tidak boleh ada teks *hardcoded* yang tidak ikut berubah saat tombol ganti bahasa diklik.
+
+## Workflow & Token Efficiency
+- Selalu gunakan Bahasa Indonesia saat menjelaskan rencana, alur, atau perubahan kode.
+- Gunakan mode **Plan** terlebih dahulu sebelum membuat atau merombak banyak file sekaligus.
+- Pisahkan kode dengan rapi (`index.html`, `style.css` jika perlu, dan `script.js` untuk logika bahasa/accordion/interaksi) agar mudah dirawat.
+- Fokus hanya pada file yang relevan dengan permintaan agar hemat token.

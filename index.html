@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PSA — PT. Pancaran Sinar Abadi | Perizinan TKA &amp; Paspor</title>
+  <meta name="description" content="PT. Pancaran Sinar Abadi (PSA) melayani pengurusan dokumen legalitas perusahaan dan keimigrasian tenaga kerja asing sejak 1995 — RPTKA, Pra-IMTA &amp; IMTA, visa, KITAS, paspor, hingga pendirian PT/PT PMA dan legalisasi dokumen.">
+  <meta name="theme-color" content="#3498DB">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PSA — PT. Pancaran Sinar Abadi | Perizinan TKA &amp; Paspor">
+  <meta property="og:description" content="Konsultan perizinan tenaga kerja asing, paspor, dan administrasi bisnis di Jakarta Selatan — melayani sejak 1995.">
+  <link rel="canonical" href="https://psaconsulting.co.id/">
+  <link rel="icon" type="image/png" href="./assets/img/logo_psa.png">
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS v4 (hasil build CLI: npm run build -> dist/output.css) -->
+  <link rel="stylesheet" href="./src/input.css">
+
+  <!-- AOS — Animate On Scroll (aset lokal, disalin dari node_modules/aos/dist) -->
+  <link rel="stylesheet" href="./assets/vendor/aos/aos.css">
+  <noscript>
+    <style>
+      .faq-panel { max-height: none !important; }
+      .reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+<body class="bg-white font-sans text-ink antialiased">
+
+  <!-- Skip link (aksesibilitas) -->
+  <a href="#home" class="sr-only rounded-lg bg-brand px-4 py-2 font-semibold text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60]" data-i18n="a11y.skip">Langsung ke konten utama</a>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header id="navbar" class="fixed inset-x-0 top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-md transition-all duration-300">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between gap-3 lg:h-20">
+
+        <!-- Logo -->
+        <a href="#home" class="group flex items-center gap-3" aria-label="PSA — Perizinan &amp; Solusi Administrasi">
+          <img
+            src="./assets/img/logo_psa.png"
+            alt=""
+            width="180"
+            height="180"
+            decoding="async"
+            class="h-10 w-10 shrink-0 object-contain transition-transform duration-300 group-hover:scale-105 lg:h-11 lg:w-11"
+          >
+          <span class="flex flex-col leading-tight">
+            <span class="text-base font-extrabold tracking-tight text-ink lg:text-lg">PSA</span>
+            <span class="text-[10px] font-semibold uppercase tracking-[0.16em] text-brand" data-i18n="nav.tagline">Perizinan &amp; Paspor</span>
+          </span>
+        </a>
+
+        <!-- Menu desktop -->
+        <nav class="hidden items-center gap-1 lg:flex" data-i18n-aria-label="nav.mainAria" aria-label="Navigasi utama">
+          <a href="#about" class="rounded-lg px-3 py-2 text-sm font-semibold text-slate-600 transition-colors duration-200 hover:bg-brand-50 hover:text-brand-800" data-i18n="nav.about">Tentang Kami</a>
+          <a href="#services" class="rounded-lg px-3 py-2 text-sm font-semibold text-slate-600 transition-colors duration-200 hover:bg-brand-50 hover:text-brand-800" data-i18n="nav.services">Layanan</a>
+          <a href="#process" class="rounded-lg px-3 py-2 text-sm font-semibold text-slate-600 transition-colors duration-200 hover:bg-brand-50 hover:text-brand-800" data-i18n="nav.process">Alur Kerja</a>
+          <a href="#faq" class="rounded-lg px-3 py-2 text-sm font-semibold text-slate-600 transition-colors duration-200 hover:bg-brand-50 hover:text-brand-800" data-i18n="nav.faq">FAQ</a>
+          <a href="#contact" class="rounded-lg px-3 py-2 text-sm font-semibold text-slate-600 transition-colors duration-200 hover:bg-brand-50 hover:text-brand-800" data-i18n="nav.contact">Kontak</a>
+        </nav>
+
+        <!-- Aksi kanan -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <!-- Toggle bahasa ID | EN -->
+          <div class="flex items-center gap-0.5 rounded-full bg-slate-100 p-1 ring-1 ring-slate-200" role="group" data-i18n-aria-label="nav.langAria" aria-label="Pilih bahasa">
+            <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+
+          <!-- CTA WhatsApp -->
+          <a data-wa="general" href="https://wa.me/62811812303" target="_blank" rel="noopener noreferrer" class="hidden items-center gap-2 rounded-full bg-brand px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-brand/30 transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-700 hover:shadow-xl hover:shadow-brand/40 md:inline-flex">
+            <i data-lucide="message-circle" class="h-4 w-4"></i>
+            <span data-i18n="nav.cta">Konsultasi</span>
+          </a>
+
+          <!-- Tombol menu mobile -->
+          <button type="button" id="menuBtn" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 text-ink transition-colors duration-200 hover:bg-slate-50 lg:hidden" aria-controls="mobileMenu" aria-expanded="false" data-i18n-aria-label="nav.menuToggleAria" aria-label="Buka atau tutup menu navigasi">
+            <span id="iconMenu"><i data-lucide="menu" class="h-5 w-5"></i></span>
+            <span id="iconClose" class="hidden"><i data-lucide="x" class="h-5 w-5"></i></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <div id="mobileMenu" class="hidden border-t border-slate-200 bg-white lg:hidden">
+      <nav class="mx-auto max-w-7xl space-y-1 px-4 py-4 sm:px-6" data-i18n-aria-label="nav.mobileAria" aria-label="Navigasi seluler">
+        <a href="#about" class="block rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 transition-colors duration-200 hover:bg-brand-50 hover:text-brand-800" data-i18n="nav.about">Tentang Kami</a>
+        <a href="#services" class="block rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 transition-colors duration-200 hover:bg-brand-50 hover:text-brand-800" data-i18n="nav.services">Layanan</a>
+        <a href="#process" class="block rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 transition-colors duration-200 hover:bg-brand-50 hover:text-brand-800" data-i18n="nav.process">Alur Kerja</a>
+        <a href="#faq" class="block rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 transition-colors duration-200 hover:bg-brand-50 hover:text-brand-800" data-i18n="nav.faq">FAQ</a>
+        <a href="#contact" class="block rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-700 transition-colors duration-200 hover:bg-brand-50 hover:text-brand-800" data-i18n="nav.contact">Kontak</a>
+        <a data-wa="general" href="https://wa.me/62811812303" target="_blank" rel="noopener noreferrer" class="mt-2 flex items-center justify-center gap-2 rounded-xl bg-brand px-4 py-3 text-sm font-bold text-white shadow-lg shadow-brand/30 transition-colors duration-200 hover:bg-brand-700">
+          <i data-lucide="message-circle" class="h-4 w-4"></i>
+          <span data-i18n="nav.cta">Konsultasi</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ==================== HERO ==================== -->
+    <section id="home" class="relative overflow-hidden bg-linear-to-b from-brand-50 via-white to-white pb-16 pt-28 lg:pb-24 lg:pt-36">
+      <div class="hero-grid pointer-events-none absolute inset-0 opacity-80"></div>
+      <div class="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-brand/20 blur-3xl"></div>
+      <div class="pointer-events-none absolute -bottom-32 -left-24 h-72 w-72 rounded-full bg-brand-800/10 blur-3xl"></div>
+
+      <div class="relative mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-10 lg:px-8">
+        <!-- Kolom teks -->
+        <div class="reveal">
+          <span class="inline-flex items-center gap-2 rounded-full border border-brand/30 bg-white/80 px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-brand-800 shadow-sm">
+            <span class="h-2 w-2 rounded-full bg-brand"></span>
+            <span data-i18n="hero.badge">Perizinan &amp; Keimigrasian Sejak 1995</span>
+          </span>
+
+          <h1 class="mt-5 text-3xl font-extrabold leading-tight tracking-tight text-ink sm:text-4xl lg:text-5xl">
+            <span data-i18n="hero.title1">Solusi</span>
+            <span class="text-brand" data-i18n="hero.titleHighlight">Perizinan TKA &amp; Paspor</span>
+            <span data-i18n="hero.title2">yang Cepat, Tepat, dan Terpercaya</span>
+          </h1>
+
+          <p class="mt-5 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg" data-i18n="hero.desc">PT. Pancaran Sinar Abadi (PSA) menyediakan jasa pengurusan dan pembuatan dokumen legalitas perusahaan maupun tenaga kerja asing sejak 1995 — mulai dari RPTKA, Pra-IMTA &amp; IMTA, visa, KITAS, paspor, hingga pendirian PT/PT PMA.</p>
+
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <a data-wa="general" href="https://wa.me/62811812303" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-xl bg-brand px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-brand/30 transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-700 hover:shadow-xl hover:shadow-brand/40 sm:text-base">
+              <i data-lucide="message-circle" class="h-5 w-5"></i>
+              <span data-i18n="hero.ctaPrimary">Konsultasi via WhatsApp</span>
+            </a>
+            <a href="#services" class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-6 py-3.5 text-sm font-bold text-ink transition-all duration-300 hover:-translate-y-0.5 hover:border-brand/50 hover:text-brand-800 hover:shadow-lg sm:text-base">
+              <span data-i18n="hero.ctaSecondary">Lihat Layanan</span>
+              <i data-lucide="arrow-right" class="h-5 w-5"></i>
+            </a>
+          </div>
+
+          <ul class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600">
+            <li class="flex items-center gap-2">
+              <i data-lucide="check-circle-2" class="h-4 w-4 text-brand"></i>
+              <span data-i18n="hero.trust1">Berdiri sejak 1995</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="check-circle-2" class="h-4 w-4 text-brand"></i>
+              <span data-i18n="hero.trust2">Prosedur cepat, tepat &amp; efisien</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="check-circle-2" class="h-4 w-4 text-brand"></i>
+              <span data-i18n="hero.trust3">Konsultan profesional &amp; terpercaya</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Kartu ringkasan layanan -->
+        <div class="reveal reveal-delay-2 relative">
+          <div class="absolute -inset-3 -z-10 rounded-[2rem] bg-linear-to-br from-brand/15 via-transparent to-brand-800/10"></div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-soft sm:p-8">
+            <div class="flex items-start gap-4">
+              <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand ring-1 ring-brand/20">
+                <i data-lucide="clipboard-list" class="h-6 w-6"></i>
+              </span>
+              <div>
+                <h2 class="text-lg font-extrabold text-ink" data-i18n="hero.cardTitle">Layanan yang Kami Tangani</h2>
+                <p class="mt-1 text-sm leading-relaxed text-slate-600" data-i18n="hero.cardSub">Satu pintu untuk kebutuhan dokumen legalitas perusahaan dan keimigrasian tenaga kerja asing.</p>
+              </div>
+            </div>
+
+            <ul class="mt-6 space-y-3">
+              <li class="flex items-start gap-3 rounded-xl bg-slate-50 px-4 py-3 transition-colors duration-200 hover:bg-brand-50">
+                <i data-lucide="badge-check" class="mt-0.5 h-5 w-5 shrink-0 text-brand"></i>
+                <span class="text-sm font-semibold text-ink" data-i18n="hero.cardItem1">RPTKA, Pra-IMTA &amp; IMTA, Visa</span>
+              </li>
+              <li class="flex items-start gap-3 rounded-xl bg-slate-50 px-4 py-3 transition-colors duration-200 hover:bg-brand-50">
+                <i data-lucide="id-card" class="mt-0.5 h-5 w-5 shrink-0 text-brand"></i>
+                <span class="text-sm font-semibold text-ink" data-i18n="hero.cardItem2">KITAS Kerja, KITAP &amp; KITAS Keluarga</span>
+              </li>
+              <li class="flex items-start gap-3 rounded-xl bg-slate-50 px-4 py-3 transition-colors duration-200 hover:bg-brand-50">
+                <i data-lucide="book-open-check" class="mt-0.5 h-5 w-5 shrink-0 text-brand"></i>
+                <span class="text-sm font-semibold text-ink" data-i18n="hero.cardItem3">Paspor Baru, Perpanjangan &amp; E-Paspor</span>
+              </li>
+              <li class="flex items-start gap-3 rounded-xl bg-slate-50 px-4 py-3 transition-colors duration-200 hover:bg-brand-50">
+                <i data-lucide="building-2" class="mt-0.5 h-5 w-5 shrink-0 text-brand"></i>
+                <span class="text-sm font-semibold text-ink" data-i18n="hero.cardItem4">Pendirian PT Lokal / PT PMA &amp; OSS/NIB</span>
+              </li>
+            </ul>
+
+            <p class="mt-6 flex items-center gap-2 text-xs font-semibold text-slate-500">
+              <i data-lucide="shield-check" class="h-4 w-4 text-brand"></i>
+              <span data-i18n="hero.cardNote">Ditangani konsultan yang profesional, handal, dan terpercaya.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TENTANG KAMI ==================== -->
+    <section id="about" class="relative bg-white py-20 lg:py-28">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <span class="inline-flex items-center rounded-full bg-brand-50 px-3 py-1 text-xs font-bold uppercase tracking-[0.16em] text-brand-800" data-i18n="about.eyebrow">Tentang Kami</span>
+          <h2 class="mt-4 text-2xl font-extrabold tracking-tight text-ink sm:text-3xl lg:text-4xl" data-i18n="about.title">PT. Pancaran Sinar Abadi — Mitra Perizinan &amp; Administrasi Bisnis Anda</h2>
+        </div>
+
+        <div class="mt-12 grid items-start gap-10 lg:mt-16 lg:grid-cols-2 lg:gap-14">
+          <!-- Narasi -->
+          <div class="reveal space-y-4 text-[15px] leading-relaxed text-slate-600 sm:text-base">
+            <p data-i18n="about.p1">PT. Pancaran Sinar Abadi (PSA) didirikan pada tahun 1995 dan dikenal luas karena konsistensinya melayani klien dengan baik — mulai dari perusahaan, lembaga, instansi, hingga perorangan.</p>
+            <p data-i18n="about.p2">Dengan pengalaman tersebut, kami ahli dalam pengurusan dokumen keimigrasian serta pembuatan izin bagi usaha baru maupun pembukaan cabang di Indonesia, termasuk kebutuhan imigrasi bagi ekspatriat dan perusahaan di wilayah Indonesia.</p>
+
+            <ul class="mt-6 space-y-3">
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-brand-50 text-brand"><i data-lucide="check" class="h-3.5 w-3.5"></i></span>
+                <span class="font-medium text-ink" data-i18n="about.point1">Berbadan hukum PT, melayani klien sejak 1995</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-brand-50 text-brand"><i data-lucide="check" class="h-3.5 w-3.5"></i></span>
+                <span class="font-medium text-ink" data-i18n="about.point2">Konsultan profesional, handal, dan terpercaya</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-brand-50 text-brand"><i data-lucide="check" class="h-3.5 w-3.5"></i></span>
+                <span class="font-medium text-ink" data-i18n="about.point3">Mengurus seluruh kebutuhan dokumen Anda hingga selesai</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-brand-50 text-brand"><i data-lucide="check" class="h-3.5 w-3.5"></i></span>
+                <span class="font-medium text-ink" data-i18n="about.point4">Melayani perusahaan, lembaga, instansi, maupun perorangan</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Statistik -->
+          <div class="reveal reveal-delay-2 grid grid-cols-2 gap-4 sm:gap-5">
+            <div class="rounded-2xl border border-slate-200 bg-linear-to-br from-brand-50 to-white p-5 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-brand/10 sm:p-6">
+              <i data-lucide="award" class="mx-auto mb-3 h-6 w-6 text-brand"></i>
+              <p class="text-3xl font-extrabold tracking-tight text-brand-800 lg:text-4xl" data-i18n="about.stat1Num">1995</p>
+              <p class="mt-1 text-sm font-semibold text-slate-600" data-i18n="about.stat1Label">Berdiri Sejak</p>
+            </div>
+            <div class="rounded-2xl border border-slate-200 bg-linear-to-br from-brand-50 to-white p-5 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-brand/10 sm:p-6">
+              <i data-lucide="calendar" class="mx-auto mb-3 h-6 w-6 text-brand"></i>
+              <p class="text-3xl font-extrabold tracking-tight text-brand-800 lg:text-4xl" data-i18n="about.stat2Num">31+</p>
+              <p class="mt-1 text-sm font-semibold text-slate-600" data-i18n="about.stat2Label">Tahun Pengalaman</p>
+            </div>
+            <div class="rounded-2xl border border-slate-200 bg-linear-to-br from-brand-50 to-white p-5 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-brand/10 sm:p-6">
+              <i data-lucide="file-check-2" class="mx-auto mb-3 h-6 w-6 text-brand"></i>
+              <p class="text-3xl font-extrabold tracking-tight text-brand-800 lg:text-4xl" data-i18n="about.stat3Num">6+</p>
+              <p class="mt-1 text-sm font-semibold text-slate-600" data-i18n="about.stat3Label">Jenis Layanan Ditangani</p>
+            </div>
+            <div class="rounded-2xl border border-slate-200 bg-linear-to-br from-brand-50 to-white p-5 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-brand/10 sm:p-6">
+              <i data-lucide="map-pin" class="mx-auto mb-3 h-6 w-6 text-brand"></i>
+              <p class="text-3xl font-extrabold tracking-tight text-brand-800 lg:text-4xl" data-i18n="about.stat4Num">Jakarta</p>
+              <p class="mt-1 text-sm font-semibold text-slate-600" data-i18n="about.stat4Label">Berbasis di Jakarta Selatan</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visi & Misi -->
+        <div class="mt-10 grid gap-6 lg:mt-12 lg:grid-cols-5">
+          <div class="reveal rounded-2xl border border-slate-200 bg-linear-to-br from-brand-50 to-white p-6 shadow-sm sm:p-8 lg:col-span-2">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-white text-brand ring-1 ring-brand/20">
+              <i data-lucide="target" class="h-6 w-6"></i>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-ink" data-i18n="about.visionLabel">Visi Kami</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600 sm:text-[15px]" data-i18n="about.visionText">Menjadi mitra perizinan dan solusi administrasi yang paling dipercaya di Indonesia — profesional, responsif, dan berorientasi pada kepastian hasil bagi setiap klien.</p>
+          </div>
+
+          <div class="reveal reveal-delay-2 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 lg:col-span-3">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-brand-50 text-brand ring-1 ring-brand/20">
+              <i data-lucide="list-checks" class="h-6 w-6"></i>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-ink" data-i18n="about.missionLabel">Misi Kami</h3>
+            <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+              <li class="flex items-start gap-3 rounded-xl bg-slate-50 px-4 py-3">
+                <i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span class="text-sm leading-relaxed text-slate-600" data-i18n="about.mission1">Memberikan pelayanan prima yang profesional, cepat, tepat, dan efisien sesuai ketentuan yang berlaku.</span>
+              </li>
+              <li class="flex items-start gap-3 rounded-xl bg-slate-50 px-4 py-3">
+                <i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span class="text-sm leading-relaxed text-slate-600" data-i18n="about.mission2">Menjaga keamanan dan kerahasiaan seluruh dokumen klien.</span>
+              </li>
+              <li class="flex items-start gap-3 rounded-xl bg-slate-50 px-4 py-3">
+                <i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span class="text-sm leading-relaxed text-slate-600" data-i18n="about.mission3">Memberikan harga yang kompetitif dengan proses yang transparan.</span>
+              </li>
+              <li class="flex items-start gap-3 rounded-xl bg-slate-50 px-4 py-3">
+                <i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span class="text-sm leading-relaxed text-slate-600" data-i18n="about.mission4">Terus mengembangkan kompetensi konsultan dan jaringan kerja agar kebutuhan klien tertangani hingga selesai.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== KEUNGGULAN ==================== -->
+    <section class="relative bg-slate-50 py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <span class="inline-flex items-center rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.16em] text-brand-800 ring-1 ring-brand/20" data-i18n="adv.eyebrow">Keunggulan Kami</span>
+          <h2 class="mt-4 text-2xl font-extrabold tracking-tight text-ink sm:text-3xl lg:text-4xl" data-i18n="adv.title">Kenapa Memilih PSA?</h2>
+          <p class="mt-4 text-[15px] leading-relaxed text-slate-600 sm:text-base" data-i18n="adv.sub">Sejak 1995 kami berkomitmen memberikan pelayanan prima — profesional, cepat, efisien, dan terpercaya.</p>
+        </div>
+
+        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:mt-14 lg:grid-cols-3">
+          <div class="reveal group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand/40 hover:shadow-xl hover:shadow-brand/10">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-brand-50 text-brand ring-1 ring-brand/20 transition-colors duration-300 group-hover:bg-brand group-hover:text-white">
+              <i data-lucide="users-round" class="h-6 w-6"></i>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-ink" data-i18n="adv1.title">Konsultan Profesional &amp; Terpercaya</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600" data-i18n="adv1.desc">Setiap permohonan ditangani oleh konsultan yang profesional, handal, dan terpercaya.</p>
+          </div>
+
+          <div class="reveal reveal-delay-1 group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand/40 hover:shadow-xl hover:shadow-brand/10">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-brand-50 text-brand ring-1 ring-brand/20 transition-colors duration-300 group-hover:bg-brand group-hover:text-white">
+              <i data-lucide="clipboard-check" class="h-6 w-6"></i>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-ink" data-i18n="adv2.title">Prosedur Cepat, Tepat &amp; Efisien</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600" data-i18n="adv2.desc">Prosedur pengurusan yang cepat, tepat, dan efisien sesuai ketentuan yang berlaku.</p>
+          </div>
+
+          <div class="reveal reveal-delay-2 group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand/40 hover:shadow-xl hover:shadow-brand/10">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-brand-50 text-brand ring-1 ring-brand/20 transition-colors duration-300 group-hover:bg-brand group-hover:text-white">
+              <i data-lucide="wallet" class="h-6 w-6"></i>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-ink" data-i18n="adv3.title">Harga Kompetitif</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600" data-i18n="adv3.desc">Kami memberikan harga yang kompetitif untuk setiap layanan pengurusan dokumen.</p>
+          </div>
+
+          <div class="reveal group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand/40 hover:shadow-xl hover:shadow-brand/10">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-brand-50 text-brand ring-1 ring-brand/20 transition-colors duration-300 group-hover:bg-brand group-hover:text-white">
+              <i data-lucide="lock" class="h-6 w-6"></i>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-ink" data-i18n="adv4.title">Keamanan Dokumen Terjamin</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600" data-i18n="adv4.desc">Jaminan keamanan dokumen perusahaan maupun pribadi Anda.</p>
+          </div>
+
+          <div class="reveal reveal-delay-1 group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand/40 hover:shadow-xl hover:shadow-brand/10">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-brand-50 text-brand ring-1 ring-brand/20 transition-colors duration-300 group-hover:bg-brand group-hover:text-white">
+              <i data-lucide="file-check-2" class="h-6 w-6"></i>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-ink" data-i18n="adv5.title">Keaslian Dokumen 100%</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600" data-i18n="adv5.desc">Jaminan 100% keaslian dokumen yang kami urus.</p>
+          </div>
+
+          <div class="reveal reveal-delay-2 group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand/40 hover:shadow-xl hover:shadow-brand/10">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-brand-50 text-brand ring-1 ring-brand/20 transition-colors duration-300 group-hover:bg-brand group-hover:text-white">
+              <i data-lucide="history" class="h-6 w-6"></i>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-ink" data-i18n="adv6.title">Pengalaman Sejak 1995</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600" data-i18n="adv6.desc">Melayani perusahaan, lembaga, instansi, maupun perorangan sejak tahun 1995.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== LAYANAN ==================== -->
+    <section id="services" class="relative bg-white py-20 lg:py-28">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <span class="inline-flex items-center rounded-full bg-brand-50 px-3 py-1 text-xs font-bold uppercase tracking-[0.16em] text-brand-800" data-i18n="services.eyebrow">Layanan Kami</span>
+          <h2 class="mt-4 text-2xl font-extrabold tracking-tight text-ink sm:text-3xl lg:text-4xl" data-i18n="services.title">Pengurusan Dokumen Legalitas Perusahaan &amp; Tenaga Kerja Asing</h2>
+          <p class="mt-4 text-[15px] leading-relaxed text-slate-600 sm:text-base" data-i18n="services.sub">Meliputi dokumen legalitas perusahaan, izin tenaga kerja asing, visa, KITAS, hingga paspor.</p>
+        </div>
+
+        <div class="mt-12 grid gap-6 lg:mt-16 lg:grid-cols-3">
+
+          <!-- Layanan 1: Perizinan TKA -->
+          <article class="reveal group flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand/40 hover:shadow-2xl hover:shadow-brand/10 sm:p-7">
+            <div class="flex items-center justify-between gap-3">
+              <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand ring-1 ring-brand/20 transition-colors duration-300 group-hover:bg-brand group-hover:text-white">
+                <i data-lucide="briefcase" class="h-6 w-6"></i>
+              </span>
+              <span class="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-slate-500" data-i18n="services.tka.tag">Tenaga Kerja Asing</span>
+            </div>
+
+            <h3 class="mt-5 text-xl font-extrabold tracking-tight text-ink" data-i18n="services.tka.title">Konsultan Perizinan Tenaga Kerja Asing</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600" data-i18n="services.tka.desc">Pendampingan bagi perusahaan yang mempekerjakan tenaga kerja asing — dari perencanaan dokumen hingga izin siap digunakan.</p>
+
+            <ul class="mt-5 space-y-3.5 text-sm">
+              <li class="flex gap-3">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span>
+                  <span class="block font-bold text-ink" data-i18n="services.tka.item1Title">RPTKA (Rencana Penggunaan Tenaga Kerja Asing)</span>
+                  <span class="text-[13px] leading-relaxed text-slate-600" data-i18n="services.tka.item1Desc">Penyusunan dan pengajuan RPTKA baru, perpanjangan, serta perubahan jabatan atau lokasi kerja.</span>
+                </span>
+              </li>
+              <li class="flex gap-3">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span>
+                  <span class="block font-bold text-ink" data-i18n="services.tka.item2Title">Pra-IMTA &amp; IMTA</span>
+                  <span class="text-[13px] leading-relaxed text-slate-600" data-i18n="services.tka.item2Desc">Pengurusan Pra-IMTA dan IMTA beserta notifikasi tenaga kerja asing sesuai ketentuan yang berlaku, termasuk perhitungan DLU.</span>
+                </span>
+              </li>
+              <li class="flex gap-3">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span>
+                  <span class="block font-bold text-ink" data-i18n="services.tka.item3Title">KITAS Kerja (Kartu Izin Tinggal Terbatas)</span>
+                  <span class="text-[13px] leading-relaxed text-slate-600" data-i18n="services.tka.item3Desc">Pengurusan KITAS kerja (ITAS) mulai dari pengajuan, perpanjangan, hingga perubahan sponsor dan E-KITAS.</span>
+                </span>
+              </li>
+              <li class="flex gap-3">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span>
+                  <span class="block font-bold text-ink" data-i18n="services.tka.item4Title">KITAP</span>
+                  <span class="text-[13px] leading-relaxed text-slate-600" data-i18n="services.tka.item4Desc">Pengurusan KITAP untuk para pemimpin puncak dan WNA yang telah memenuhi masa tinggal tertentu.</span>
+                </span>
+              </li>
+              <li class="flex gap-3">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span>
+                  <span class="block font-bold text-ink" data-i18n="services.tka.item5Title">Visa Bisnis &amp; Kunjungan</span>
+                  <span class="text-[13px] leading-relaxed text-slate-600" data-i18n="services.tka.item5Desc">Single Entry &amp; Multiple Entry Business Visa, serta visa kunjungan untuk keperluan survei usaha atau rapat korporat.</span>
+                </span>
+              </li>
+            </ul>
+
+            <div class="mt-auto pt-6">
+              <a data-wa="services.tka.title" href="https://wa.me/62811812303" target="_blank" rel="noopener noreferrer" class="flex w-full items-center justify-center gap-2 rounded-xl border border-brand/30 bg-brand-50 px-4 py-3 text-sm font-bold text-brand-800 transition-all duration-300 hover:bg-brand hover:text-white">
+                <i data-lucide="message-circle" class="h-4 w-4"></i>
+                <span data-i18n="services.cta">Konsultasi layanan ini</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Layanan 2: Paspor -->
+          <article class="reveal reveal-delay-1 group flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand/40 hover:shadow-2xl hover:shadow-brand/10 sm:p-7">
+            <div class="flex items-center justify-between gap-3">
+              <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand ring-1 ring-brand/20 transition-colors duration-300 group-hover:bg-brand group-hover:text-white">
+                <i data-lucide="book-open-check" class="h-6 w-6"></i>
+              </span>
+              <span class="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-slate-500" data-i18n="services.passport.tag">Paspor</span>
+            </div>
+
+            <h3 class="mt-5 text-xl font-extrabold tracking-tight text-ink" data-i18n="services.passport.title">Pembuatan &amp; Pengurusan Paspor</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600" data-i18n="services.passport.desc">Layanan pengurusan paspor untuk keperluan bisnis, sekolah, liburan, hingga penempatan kerja ke luar negeri dengan proses yang rapi.</p>
+
+            <ul class="mt-5 space-y-3.5 text-sm">
+              <li class="flex gap-3">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span>
+                  <span class="block font-bold text-ink" data-i18n="services.passport.item1Title">Paspor Baru</span>
+                  <span class="text-[13px] leading-relaxed text-slate-600" data-i18n="services.passport.item1Desc">Pengajuan paspor pertama kali termasuk bantuan pengisian formulir dan pendampingan pemeriksaan berkas.</span>
+                </span>
+              </li>
+              <li class="flex gap-3">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span>
+                  <span class="block font-bold text-ink" data-i18n="services.passport.item2Title">Perpanjangan Paspor</span>
+                  <span class="text-[13px] leading-relaxed text-slate-600" data-i18n="services.passport.item2Desc">Perpanjangan paspor yang habis masa berlaku dengan penjadwalan dan persiapan dokumen yang teratur.</span>
+                </span>
+              </li>
+              <li class="flex gap-3">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span>
+                  <span class="block font-bold text-ink" data-i18n="services.passport.item3Title">Perubahan Data</span>
+                  <span class="text-[13px] leading-relaxed text-slate-600" data-i18n="services.passport.item3Desc">Perubahan data seperti nama, tanggal lahir, atau data keluarga sesuai dokumen resmi terbaru.</span>
+                </span>
+              </li>
+              <li class="flex gap-3">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span>
+                  <span class="block font-bold text-ink" data-i18n="services.passport.item4Title">Paspor Elektronik (E-Paspor)</span>
+                  <span class="text-[13px] leading-relaxed text-slate-600" data-i18n="services.passport.item4Desc">Pengurusan E-Paspor dengan chip data biometrik untuk keamanan dokumen yang lebih tinggi.</span>
+                </span>
+              </li>
+              <li class="flex gap-3">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span>
+                  <span class="block font-bold text-ink" data-i18n="services.passport.item5Title">Layanan Percepatan</span>
+                  <span class="text-[13px] leading-relaxed text-slate-600" data-i18n="services.passport.item5Desc">Pengurusan cepat untuk kebutuhan mendesak, dengan pendampingan dokumen hingga paspor diterima.</span>
+                </span>
+              </li>
+            </ul>
+
+            <div class="mt-auto pt-6">
+              <a data-wa="services.passport.title" href="https://wa.me/62811812303" target="_blank" rel="noopener noreferrer" class="flex w-full items-center justify-center gap-2 rounded-xl border border-brand/30 bg-brand-50 px-4 py-3 text-sm font-bold text-brand-800 transition-all duration-300 hover:bg-brand hover:text-white">
+                <i data-lucide="message-circle" class="h-4 w-4"></i>
+                <span data-i18n="services.cta">Konsultasi layanan ini</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Layanan 3: Pendukung Bisnis -->
+          <article class="reveal reveal-delay-2 group flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand/40 hover:shadow-2xl hover:shadow-brand/10 sm:p-7">
+            <div class="flex items-center justify-between gap-3">
+              <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand ring-1 ring-brand/20 transition-colors duration-300 group-hover:bg-brand group-hover:text-white">
+                <i data-lucide="building-2" class="h-6 w-6"></i>
+              </span>
+              <span class="rounded-full bg-slate-100 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-slate-500" data-i18n="services.biz.tag">Layanan Pendukung</span>
+            </div>
+
+            <h3 class="mt-5 text-xl font-extrabold tracking-tight text-ink" data-i18n="services.biz.title">Pendukung Bisnis &amp; Administrasi</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600" data-i18n="services.biz.desc">Langkah awal untuk perusahaan lokal maupun asing, lengkap dengan legalisasi dokumen dan izin keluarga.</p>
+
+            <ul class="mt-5 space-y-3.5 text-sm">
+              <li class="flex gap-3">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span>
+                  <span class="block font-bold text-ink" data-i18n="services.biz.item1Title">Pendirian PT Lokal &amp; PT PMA</span>
+                  <span class="text-[13px] leading-relaxed text-slate-600" data-i18n="services.biz.item1Desc">Pendirian badan usaha, akta notaris, SK Kemenkumham, hingga NPWP dan pembukaan rekening perusahaan.</span>
+                </span>
+              </li>
+              <li class="flex gap-3">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span>
+                  <span class="block font-bold text-ink" data-i18n="services.biz.item2Title">Izin Usaha &amp; Sertifikasi (OSS/NIB)</span>
+                  <span class="text-[13px] leading-relaxed text-slate-600" data-i18n="services.biz.item2Desc">Pendaftaran OSS, penerbitan NIB, serta pengurusan izin dan sertifikasi sektor sesuai KBLI perusahaan.</span>
+                </span>
+              </li>
+              <li class="flex gap-3">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span>
+                  <span class="block font-bold text-ink" data-i18n="services.biz.item3Title">Legalisasi Dokumen</span>
+                  <span class="text-[13px] leading-relaxed text-slate-600" data-i18n="services.biz.item3Desc">Legalisasi Kemenkumham, Kemenlu, dan kedutaan negara tujuan untuk dokumen yang digunakan di luar negeri.</span>
+                </span>
+              </li>
+              <li class="flex gap-3">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span>
+                  <span class="block font-bold text-ink" data-i18n="services.biz.item4Title">Visa Keluarga (KITAS Keluarga)</span>
+                  <span class="text-[13px] leading-relaxed text-slate-600" data-i18n="services.biz.item4Desc">Pengurusan KITAS istri/anak, visa keluarga, dan perpanjangan izin tinggal yang menyertai karyawan asing.</span>
+                </span>
+              </li>
+              <li class="flex gap-3">
+                <i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                <span>
+                  <span class="block font-bold text-ink" data-i18n="services.biz.item5Title">Izin Perusahaan Konstruksi Asing</span>
+                  <span class="text-[13px] leading-relaxed text-slate-600" data-i18n="services.biz.item5Desc">Pengurusan perizinan bagi perusahaan konstruksi asing yang akan beroperasi di Indonesia.</span>
+                </span>
+              </li>
+            </ul>
+
+            <div class="mt-auto pt-6">
+              <a data-wa="services.biz.title" href="https://wa.me/62811812303" target="_blank" rel="noopener noreferrer" class="flex w-full items-center justify-center gap-2 rounded-xl border border-brand/30 bg-brand-50 px-4 py-3 text-sm font-bold text-brand-800 transition-all duration-300 hover:bg-brand hover:text-white">
+                <i data-lucide="message-circle" class="h-4 w-4"></i>
+                <span data-i18n="services.cta">Konsultasi layanan ini</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ALUR KERJA ==================== -->
+    <section id="process" class="relative overflow-hidden bg-linear-to-br from-brand-800 to-ink py-20 lg:py-28">
+      <div class="pointer-events-none absolute -right-20 -top-24 h-80 w-80 rounded-full bg-brand/20 blur-3xl"></div>
+      <div class="pointer-events-none absolute -bottom-28 -left-16 h-72 w-72 rounded-full bg-brand/10 blur-3xl"></div>
+
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <span class="inline-flex items-center rounded-full bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-[0.16em] text-brand-100 ring-1 ring-white/20" data-i18n="process.eyebrow">Alur Kerja</span>
+          <h2 class="mt-4 text-2xl font-extrabold tracking-tight text-white sm:text-3xl lg:text-4xl" data-i18n="process.title">Empat Langkah Mudah Menuju Izin Anda</h2>
+          <p class="mt-4 text-[15px] leading-relaxed text-slate-300 sm:text-base" data-i18n="process.sub">Alur yang jelas dan terukur — Anda selalu tahu dokumen berada di tahap mana.</p>
+        </div>
+
+        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
+
+          <div class="reveal group relative rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand/60 hover:bg-white/10">
+            <span class="absolute right-5 top-3 text-4xl font-extrabold tracking-tight text-white/10">01</span>
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-brand text-white shadow-lg shadow-brand/30 transition-transform duration-300 group-hover:scale-105">
+              <i data-lucide="messages-square" class="h-6 w-6"></i>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-white" data-i18n="process.step1Title">Konsultasi &amp; Analisis Kebutuhan</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-300" data-i18n="process.step1Desc">Kami mendengarkan kebutuhan Anda, memeriksa status izin saat ini, lalu menentukan jalur pengajuan beserta perkiraan waktu dan biaya.</p>
+          </div>
+
+          <div class="reveal reveal-delay-1 group relative rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand/60 hover:bg-white/10">
+            <span class="absolute right-5 top-3 text-4xl font-extrabold tracking-tight text-white/10">02</span>
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-brand text-white shadow-lg shadow-brand/30 transition-transform duration-300 group-hover:scale-105">
+              <i data-lucide="folder-check" class="h-6 w-6"></i>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-white" data-i18n="process.step2Title">Pengumpulan &amp; Verifikasi Dokumen</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-300" data-i18n="process.step2Desc">Kami mengirim checklist dokumen yang diperlukan, lalu memeriksa kelengkapan dan keabsahannya sebelum diajukan ke instansi.</p>
+          </div>
+
+          <div class="reveal reveal-delay-2 group relative rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand/60 hover:bg-white/10">
+            <span class="absolute right-5 top-3 text-4xl font-extrabold tracking-tight text-white/10">03</span>
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-brand text-white shadow-lg shadow-brand/30 transition-transform duration-300 group-hover:scale-105">
+              <i data-lucide="file-search" class="h-6 w-6"></i>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-white" data-i18n="process.step3Title">Pengurusan &amp; Pemantauan</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-300" data-i18n="process.step3Desc">Tim kami mengajukan permohonan, memantau proses di instansi terkait, dan menginformasikan setiap perkembangan kepada Anda.</p>
+          </div>
+
+          <div class="reveal reveal-delay-3 group relative rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand/60 hover:bg-white/10">
+            <span class="absolute right-5 top-3 text-4xl font-extrabold tracking-tight text-white/10">04</span>
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-brand text-white shadow-lg shadow-brand/30 transition-transform duration-300 group-hover:scale-105">
+              <i data-lucide="badge-check" class="h-6 w-6"></i>
+            </span>
+            <h3 class="mt-5 text-lg font-bold text-white" data-i18n="process.step4Title">Izin Terbit &amp; Serah Terima</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-300" data-i18n="process.step4Desc">Dokumen atau izin yang telah terbit diserahkan beserta panduan perpanjangan agar Anda siap menghadapi tenggat berikutnya.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FAQ ==================== -->
+    <section id="faq" class="relative bg-white py-20 lg:py-28">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <span class="inline-flex items-center rounded-full bg-brand-50 px-3 py-1 text-xs font-bold uppercase tracking-[0.16em] text-brand-800" data-i18n="faq.eyebrow">FAQ</span>
+          <h2 class="mt-4 text-2xl font-extrabold tracking-tight text-ink sm:text-3xl lg:text-4xl" data-i18n="faq.title">Pertanyaan yang Sering Diajukan</h2>
+          <p class="mt-4 text-[15px] leading-relaxed text-slate-600 sm:text-base" data-i18n="faq.sub">Belum menemukan jawaban yang Anda cari? Tim kami siap membantu melalui WhatsApp.</p>
+        </div>
+
+        <div class="mx-auto mt-10 max-w-3xl space-y-4 lg:mt-14">
+
+          <div class="faq-item reveal rounded-2xl border border-slate-200 bg-white transition-all duration-300">
+            <button type="button" class="faq-toggle flex w-full items-center justify-between gap-4 px-5 py-4 text-left sm:px-6 sm:py-5" aria-expanded="false">
+              <span class="faq-question text-[15px] font-bold text-ink sm:text-base" data-i18n="faq.q1">Berapa lama proses pengurusan RPTKA dan KITAS kerja?</span>
+              <span class="faq-icon grid h-8 w-8 shrink-0 place-items-center rounded-full bg-brand-50 text-brand"><i data-lucide="chevron-down" class="h-4 w-4"></i></span>
+            </button>
+            <div class="faq-panel">
+              <p class="px-5 pb-5 text-sm leading-relaxed text-slate-600 sm:px-6" data-i18n="faq.a1">Waktu penyelesaian bergantung pada jenis izin dan kelengkapan dokumen. Setelah konsultasi awal, kami sampaikan perkiraan waktu sesuai jenis layanan yang Anda butuhkan.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal rounded-2xl border border-slate-200 bg-white transition-all duration-300">
+            <button type="button" class="faq-toggle flex w-full items-center justify-between gap-4 px-5 py-4 text-left sm:px-6 sm:py-5" aria-expanded="false">
+              <span class="faq-question text-[15px] font-bold text-ink sm:text-base" data-i18n="faq.q2">Dokumen apa saja yang diperlukan untuk pengajuan RPTKA?</span>
+              <span class="faq-icon grid h-8 w-8 shrink-0 place-items-center rounded-full bg-brand-50 text-brand"><i data-lucide="chevron-down" class="h-4 w-4"></i></span>
+            </button>
+            <div class="faq-panel">
+              <p class="px-5 pb-5 text-sm leading-relaxed text-slate-600 sm:px-6" data-i18n="faq.a2">Data yang umumnya diperlukan meliputi data perusahaan, data calon tenaga kerja asing, dan data penanggung jawab tenaga kerja asing. Daftar dokumen lengkap kami kirimkan sesuai jenis izin yang diajukan.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal rounded-2xl border border-slate-200 bg-white transition-all duration-300">
+            <button type="button" class="faq-toggle flex w-full items-center justify-between gap-4 px-5 py-4 text-left sm:px-6 sm:py-5" aria-expanded="false">
+              <span class="faq-question text-[15px] font-bold text-ink sm:text-base" data-i18n="faq.q3">Apakah bisa diurus jika perusahaan saya belum memiliki NIB?</span>
+              <span class="faq-icon grid h-8 w-8 shrink-0 place-items-center rounded-full bg-brand-50 text-brand"><i data-lucide="chevron-down" class="h-4 w-4"></i></span>
+            </button>
+            <div class="faq-panel">
+              <p class="px-5 pb-5 text-sm leading-relaxed text-slate-600 sm:px-6" data-i18n="faq.a3">Bisa. Sebagai bagian dari layanan pendukung, kami dapat membantu pendirian badan usaha, pendaftaran OSS, serta penerbitan NIB terlebih dahulu sebelum melangkah ke perizinan tenaga kerja asing.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal rounded-2xl border border-slate-200 bg-white transition-all duration-300">
+            <button type="button" class="faq-toggle flex w-full items-center justify-between gap-4 px-5 py-4 text-left sm:px-6 sm:py-5" aria-expanded="false">
+              <span class="faq-question text-[15px] font-bold text-ink sm:text-base" data-i18n="faq.q4">Berapa biaya jasanya?</span>
+              <span class="faq-icon grid h-8 w-8 shrink-0 place-items-center rounded-full bg-brand-50 text-brand"><i data-lucide="chevron-down" class="h-4 w-4"></i></span>
+            </button>
+            <div class="faq-panel">
+              <p class="px-5 pb-5 text-sm leading-relaxed text-slate-600 sm:px-6" data-i18n="faq.a4">Biaya layanan kami kompetitif dan disesuaikan dengan jenis izin serta jumlah tenaga kerja. Rincian biaya kami sampaikan setelah konsultasi dan sebelum pekerjaan dimulai.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal rounded-2xl border border-slate-200 bg-white transition-all duration-300">
+            <button type="button" class="faq-toggle flex w-full items-center justify-between gap-4 px-5 py-4 text-left sm:px-6 sm:py-5" aria-expanded="false">
+              <span class="faq-question text-[15px] font-bold text-ink sm:text-base" data-i18n="faq.q5">Apakah melayani klien di luar Jakarta?</span>
+              <span class="faq-icon grid h-8 w-8 shrink-0 place-items-center rounded-full bg-brand-50 text-brand"><i data-lucide="chevron-down" class="h-4 w-4"></i></span>
+            </button>
+            <div class="faq-panel">
+              <p class="px-5 pb-5 text-sm leading-relaxed text-slate-600 sm:px-6" data-i18n="faq.a5">Ya. Kami melayani perusahaan, lembaga, instansi, maupun perorangan di wilayah Indonesia, termasuk pembukaan cabang di berbagai daerah. Komunikasi dapat dilakukan melalui telepon dan email.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal rounded-2xl border border-slate-200 bg-white transition-all duration-300">
+            <button type="button" class="faq-toggle flex w-full items-center justify-between gap-4 px-5 py-4 text-left sm:px-6 sm:py-5" aria-expanded="false">
+              <span class="faq-question text-[15px] font-bold text-ink sm:text-base" data-i18n="faq.q6">Apa perbedaan IMTA dan Notifikasi?</span>
+              <span class="faq-icon grid h-8 w-8 shrink-0 place-items-center rounded-full bg-brand-50 text-brand"><i data-lucide="chevron-down" class="h-4 w-4"></i></span>
+            </button>
+            <div class="faq-panel">
+              <p class="px-5 pb-5 text-sm leading-relaxed text-slate-600 sm:px-6" data-i18n="faq.a6">IMTA adalah istilah lama untuk izin mempekerjakan tenaga kerja asing, yang kini digantikan mekanisme notifikasi kepada Kementerian Ketenagakerjaan. Kami membantu proses notifikasi sesuai regulasi yang berlaku saat ini.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal rounded-2xl border border-slate-200 bg-white transition-all duration-300">
+            <button type="button" class="faq-toggle flex w-full items-center justify-between gap-4 px-5 py-4 text-left sm:px-6 sm:py-5" aria-expanded="false">
+              <span class="faq-question text-[15px] font-bold text-ink sm:text-base" data-i18n="faq.q7">Apakah paspor bisa dipercepat untuk keperluan mendesak?</span>
+              <span class="faq-icon grid h-8 w-8 shrink-0 place-items-center rounded-full bg-brand-50 text-brand"><i data-lucide="chevron-down" class="h-4 w-4"></i></span>
+            </button>
+            <div class="faq-panel">
+              <p class="px-5 pb-5 text-sm leading-relaxed text-slate-600 sm:px-6" data-i18n="faq.a7">Ya. Untuk kebutuhan mendesak seperti keberangkatan bisnis atau sekolah, kami menyediakan layanan percepatan dengan penjadwalan prioritas dan pendampingan langsung. Waktu penyelesaian bergantung pada kuota dan kebijakan kantor imigrasi setempat.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal rounded-2xl border border-slate-200 bg-white transition-all duration-300">
+            <button type="button" class="faq-toggle flex w-full items-center justify-between gap-4 px-5 py-4 text-left sm:px-6 sm:py-5" aria-expanded="false">
+              <span class="faq-question text-[15px] font-bold text-ink sm:text-base" data-i18n="faq.q8">Bagaimana proses legalisasi dokumen agar bisa digunakan di luar negeri?</span>
+              <span class="faq-icon grid h-8 w-8 shrink-0 place-items-center rounded-full bg-brand-50 text-brand"><i data-lucide="chevron-down" class="h-4 w-4"></i></span>
+            </button>
+            <div class="faq-panel">
+              <p class="px-5 pb-5 text-sm leading-relaxed text-slate-600 sm:px-6" data-i18n="faq.a8">Dokumen yang akan digunakan di luar negeri umumnya melalui legalisasi Kemenkumham, Kemenlu, dan kedutaan negara tujuan. Kami memeriksa kebutuhan dokumen Anda dan mengurus seluruh tahapannya.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal mt-10 text-center">
+          <a data-wa="general" href="https://wa.me/62811812303" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-xl bg-brand px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-brand/30 transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-700 hover:shadow-xl hover:shadow-brand/40">
+            <i data-lucide="message-circle" class="h-5 w-5"></i>
+            <span data-i18n="faq.cta">Tanya Langsung via WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== KONTAK ==================== -->
+    <section id="contact" class="relative bg-slate-50 py-20 lg:py-28">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <span class="inline-flex items-center rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.16em] text-brand-800 ring-1 ring-brand/20" data-i18n="contact.eyebrow">Hubungi Kami</span>
+          <h2 class="mt-4 text-2xl font-extrabold tracking-tight text-ink sm:text-3xl lg:text-4xl" data-i18n="contact.title">Siap Memulai? Hubungi Tim Kami</h2>
+          <p class="mt-4 text-[15px] leading-relaxed text-slate-600 sm:text-base" data-i18n="contact.sub">Ceritakan kebutuhan Anda, tim kami akan segera menghubungi Anda kembali.</p>
+        </div>
+
+        <div class="mt-12 grid gap-6 lg:mt-16 lg:grid-cols-5 lg:gap-8">
+
+          <!-- Informasi kontak -->
+          <div class="reveal lg:col-span-2">
+            <div class="h-full rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-7">
+              <h3 class="text-lg font-extrabold text-ink" data-i18n="contact.infoTitle">Informasi Kontak</h3>
+
+              <ul class="mt-6 space-y-5 text-sm">
+                <li class="flex gap-3">
+                  <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand ring-1 ring-brand/20"><i data-lucide="map-pin" class="h-5 w-5"></i></span>
+                  <span>
+                    <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-400" data-i18n="contact.addrLabel">Kantor Kami</span>
+                    <span class="mt-0.5 block font-semibold leading-relaxed text-ink" data-i18n="contact.addrValue">Graha Erdalina Jl. K.H. Abdullah Syafei, Nomor 25 C-D – Tebet, Jakarta Selatan 12840</span>
+                  </span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand ring-1 ring-brand/20"><i data-lucide="phone" class="h-5 w-5"></i></span>
+                  <span>
+                    <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-400" data-i18n="contact.phoneLabel">Telepon / WhatsApp</span>
+                    <a href="tel:+62811812303" class="mt-0.5 block font-semibold text-ink transition-colors duration-200 hover:text-brand">+62 811 812 303</a>
+                  </span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand ring-1 ring-brand/20"><i data-lucide="mail" class="h-5 w-5"></i></span>
+                  <span>
+                    <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-400" data-i18n="contact.emailLabel">Email</span>
+                    <a href="mailto:erdalina71@yahoo.com" class="mt-0.5 block font-semibold text-ink transition-colors duration-200 hover:text-brand">erdalina71@yahoo.com</a>
+                    <a href="mailto:doni.osmon78@gmail.com" class="mt-0.5 block break-all font-semibold text-ink transition-colors duration-200 hover:text-brand">doni.osmon78@gmail.com</a>
+                  </span>
+                </li>
+                <li class="flex gap-3">
+                  <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand ring-1 ring-brand/20"><i data-lucide="clock" class="h-5 w-5"></i></span>
+                  <span>
+                    <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-400" data-i18n="contact.hoursLabel">Jam Operasional</span>
+                    <span class="mt-0.5 block font-semibold text-ink" data-i18n="contact.hoursValue">Senin – Jumat, 08.30 – 17.00 WIB</span>
+                  </span>
+                </li>
+              </ul>
+
+              <a data-wa="general" href="https://wa.me/62811812303" target="_blank" rel="noopener noreferrer" class="mt-7 flex w-full items-center justify-center gap-2 rounded-xl bg-brand px-5 py-3.5 text-sm font-bold text-white shadow-lg shadow-brand/30 transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-700 hover:shadow-xl hover:shadow-brand/40">
+                <i data-lucide="message-circle" class="h-5 w-5"></i>
+                <span data-i18n="contact.waBtn">Chat Langsung via WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Formulir konsultasi -->
+          <div class="reveal reveal-delay-1 lg:col-span-3">
+            <form id="consultForm" class="h-full rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-7" novalidate>
+              <h3 class="text-lg font-extrabold text-ink" data-i18n="contact.formTitle">Formulir Konsultasi</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-slate-600" data-i18n="contact.formSub">Isi data singkat berikut, lalu Anda akan diarahkan ke WhatsApp dengan pesan yang sudah terisi otomatis.</p>
+
+              <div class="mt-6 grid gap-4 sm:grid-cols-2">
+                <div>
+                  <label for="cf-name" class="block text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="contact.formName">Nama Lengkap</label>
+                  <input id="cf-name" name="name" type="text" required autocomplete="name" data-i18n-placeholder="contact.formNamePh" placeholder="Contoh: Budi Santoso" class="mt-1.5 w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-ink outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/25">
+                </div>
+                <div>
+                  <label for="cf-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="contact.formPhone">Nomor WhatsApp</label>
+                  <input id="cf-phone" name="phone" type="tel" required autocomplete="tel" data-i18n-placeholder="contact.formPhonePh" placeholder="Contoh: 0812 3456 7890" class="mt-1.5 w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-ink outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/25">
+                </div>
+              </div>
+
+              <div class="mt-4 grid gap-4 sm:grid-cols-2">
+                <div>
+                  <label for="cf-email" class="block text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="contact.formEmail">Email (opsional)</label>
+                  <input id="cf-email" name="email" type="email" autocomplete="email" data-i18n-placeholder="contact.formEmailPh" placeholder="nama@perusahaan.com" class="mt-1.5 w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-ink outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/25">
+                </div>
+                <div>
+                  <label for="cf-service" class="block text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="contact.formService">Layanan yang Dibutuhkan</label>
+                  <select id="cf-service" name="service" class="mt-1.5 w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-ink outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/25">
+                    <option value="" data-i18n="contact.formServicePh">Pilih layanan</option>
+                    <option value="services.tka.title" data-i18n="services.tka.title">Konsultan Perizinan Tenaga Kerja Asing</option>
+                    <option value="services.passport.title" data-i18n="services.passport.title">Pembuatan &amp; Pengurusan Paspor</option>
+                    <option value="services.biz.title" data-i18n="services.biz.title">Pendukung Bisnis &amp; Administrasi</option>
+                    <option value="contact.formOther" data-i18n="contact.formOther">Lainnya / Belum yakin</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <label for="cf-message" class="block text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="contact.formMessage">Pesan</label>
+                <textarea id="cf-message" name="message" rows="4" required data-i18n-placeholder="contact.formMessagePh" placeholder="Ceritakan kebutuhan Anda, misalnya jumlah tenaga kerja asing atau tenggat waktu yang diharapkan." class="mt-1.5 w-full resize-y rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm text-ink outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/25"></textarea>
+              </div>
+
+              <p id="formError" class="mt-4 hidden rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-semibold text-red-600" role="alert"></p>
+
+              <div class="mt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <button type="submit" class="inline-flex items-center justify-center gap-2 rounded-xl bg-brand px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-brand/30 transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-700 hover:shadow-xl hover:shadow-brand/40">
+                  <i data-lucide="send" class="h-5 w-5"></i>
+                  <span data-i18n="contact.formSubmit">Kirim via WhatsApp</span>
+                </button>
+                <p class="flex items-start gap-2 text-xs leading-relaxed text-slate-500 sm:max-w-xs">
+                  <i data-lucide="shield-check" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+                  <span data-i18n="contact.formNote">Kami tidak pernah membagikan data Anda kepada pihak ketiga.</span>
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Peta lokasi (Google Maps) -->
+        <div class="reveal mt-6 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm lg:mt-8">
+          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 px-6 py-4 sm:px-7">
+            <h3 class="flex items-center gap-2 text-sm font-extrabold text-ink">
+              <i data-lucide="map-pin" class="h-4 w-4 text-brand"></i>
+              <span data-i18n="contact.mapTitle">Lokasi Kantor Kami</span>
+            </h3>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Graha+Erdalina+Jakarta+Selatan" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-brand transition-colors duration-200 hover:text-brand-800">
+              <span data-i18n="contact.mapLink">Buka di Google Maps</span>
+              <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+            </a>
+          </div>
+          <div class="aspect-[4/3] w-full sm:aspect-video lg:aspect-[21/9]">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.293951201275!2d106.85377037598718!3d-6.224918660967214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3fd957ef679%3A0xdc583d5c112f706c!2sGraha%20Erdalina!5e0!3m2!1sen!2sid!4v1798018128853!5m2!1sen!2sid"
+              title="Peta lokasi kantor PT. Pancaran Sinar Abadi — Graha Erdalina, Jakarta Selatan"
+              class="h-full w-full border-0"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="relative overflow-hidden bg-linear-to-br from-ink to-brand-800 text-slate-300">
+    <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
+      <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+
+        <!-- Brand -->
+        <div>
+          <a href="#home" class="inline-flex items-center gap-3" aria-label="PSA — Perizinan &amp; Solusi Administrasi">
+            <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white p-1.5 shadow-lg shadow-brand/30">
+              <img
+                src="./assets/img/logo_psa.png"
+                alt=""
+                width="180"
+                height="180"
+                loading="lazy"
+                decoding="async"
+                class="h-full w-full object-contain"
+              >
+            </span>
+            <span class="flex flex-col leading-tight">
+              <span class="text-base font-extrabold text-white">PSA</span>
+              <span class="text-[10px] font-semibold uppercase tracking-[0.16em] text-brand" data-i18n="nav.tagline">Perizinan &amp; Paspor</span>
+            </span>
+          </a>
+          <p class="mt-4 text-sm leading-relaxed text-slate-300/80" data-i18n="footer.desc">Sejak tahun 1995, PT. Pancaran Sinar Abadi (PSA) melayani pendirian perusahaan asing dan pengurusan dokumen tenaga kerja asing bagi perusahaan, lembaga, maupun perorangan. Kami ahli dalam bidang dokumen keimigrasian dan perizinan usaha baru maupun pembukaan cabang di Indonesia.</p>
+        </div>
+
+        <!-- Tautan cepat -->
+        <div>
+          <h3 class="text-sm font-extrabold uppercase tracking-wider text-white" data-i18n="footer.quickTitle">Tautan Cepat</h3>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a href="#about" class="transition-colors duration-200 hover:text-brand" data-i18n="nav.about">Tentang Kami</a></li>
+            <li><a href="#services" class="transition-colors duration-200 hover:text-brand" data-i18n="nav.services">Layanan</a></li>
+            <li><a href="#process" class="transition-colors duration-200 hover:text-brand" data-i18n="nav.process">Alur Kerja</a></li>
+            <li><a href="#faq" class="transition-colors duration-200 hover:text-brand" data-i18n="nav.faq">FAQ</a></li>
+            <li><a href="#contact" class="transition-colors duration-200 hover:text-brand" data-i18n="nav.contact">Kontak</a></li>
+          </ul>
+        </div>
+
+        <!-- Layanan -->
+        <div>
+          <h3 class="text-sm font-extrabold uppercase tracking-wider text-white" data-i18n="footer.servicesTitle">Layanan</h3>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a href="#services" class="transition-colors duration-200 hover:text-brand" data-i18n="footer.servicesItem1">Perizinan TKA (RPTKA, Pra-IMTA &amp; IMTA, KITAS)</a></li>
+            <li><a href="#services" class="transition-colors duration-200 hover:text-brand" data-i18n="footer.servicesItem2">Pengurusan Paspor &amp; E-Paspor</a></li>
+            <li><a href="#services" class="transition-colors duration-200 hover:text-brand" data-i18n="footer.servicesItem3">Pendirian PT / PT PMA &amp; Perizinan Usaha</a></li>
+            <li><a href="#services" class="transition-colors duration-200 hover:text-brand" data-i18n="footer.servicesItem4">Dokumen Legalitas Perusahaan</a></li>
+          </ul>
+        </div>
+
+        <!-- Kontak -->
+        <div>
+          <h3 class="text-sm font-extrabold uppercase tracking-wider text-white" data-i18n="footer.contactTitle">Hubungi Kami</h3>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li class="flex gap-3">
+              <i data-lucide="map-pin" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+              <span data-i18n="contact.addrValue">Graha Erdalina Jl. K.H. Abdullah Syafei, Nomor 25 C-D – Tebet, Jakarta Selatan 12840</span>
+            </li>
+            <li class="flex gap-3">
+              <i data-lucide="phone" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+              <a href="tel:+62811812303" class="transition-colors duration-200 hover:text-brand">+62 811 812 303</a>
+            </li>
+            <li class="flex gap-3">
+              <i data-lucide="mail" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+              <a href="mailto:erdalina71@yahoo.com" class="break-all transition-colors duration-200 hover:text-brand">erdalina71@yahoo.com</a>
+            </li>
+            <li class="flex gap-3">
+              <i data-lucide="mail" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+              <a href="mailto:doni.osmon78@gmail.com" class="break-all transition-colors duration-200 hover:text-brand">doni.osmon78@gmail.com</a>
+            </li>
+            <li class="flex gap-3">
+              <i data-lucide="clock" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>
+              <span data-i18n="contact.hoursValue">Senin – Jumat, 08.30 – 17.00 WIB</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Baris bawah -->
+    <div class="border-t border-white/10">
+      <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 py-5 text-xs text-slate-400 sm:flex-row sm:px-6 lg:px-8">
+        <p>&copy; 2026 PT. Pancaran Sinar Abadi. <span data-i18n="footer.rights">Seluruh hak cipta dilindungi.</span></p>
+        <a href="#home" class="inline-flex items-center gap-1.5 font-semibold text-slate-300 transition-colors duration-200 hover:text-brand">
+          <span data-i18n="footer.backToTop">Kembali ke atas</span>
+          <i data-lucide="arrow-up" class="h-4 w-4"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tombol WhatsApp mengambang -->
+  <a data-wa="general" href="https://wa.me/62811812303" target="_blank" rel="noopener noreferrer" class="fixed bottom-5 right-5 z-40 grid h-14 w-14 place-items-center rounded-full bg-[#25D366] text-white shadow-xl shadow-emerald-700/30 transition-transform duration-300 hover:-translate-y-1 hover:scale-105" data-i18n-aria-label="contact.floatWaAria" aria-label="Hubungi kami melalui WhatsApp">
+    <i data-lucide="message-circle" class="h-7 w-7"></i>
+  </a>
+
+  <!-- Ikon (Lucide), AOS & logika halaman -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="./assets/vendor/aos/aos.js"></script>
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
